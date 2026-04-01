@@ -1,0 +1,5 @@
+{
+  "name": "AI Weather Agent",
+  "description": "A simple app where an AI agent fetches and displays weather information for any city using function calling.",
+  "requestFramePermissions": []
+}
